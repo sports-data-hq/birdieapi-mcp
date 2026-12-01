@@ -22,6 +22,9 @@ Seasons: 2025, 2026. Season naming: the tour season year. Competitions, by their
 | `birdieapi-lpga-2025-players.csv` | 475 |
 | `birdieapi-lpga-2025-results.csv` | 3,582 |
 | `birdieapi-lpga-2025-tournaments.csv` | 33 |
+| `birdieapi-lpga-2026-players.csv` | 474 |
+| `birdieapi-lpga-2026-results.csv` | 3,584 |
+| `birdieapi-lpga-2026-tournaments.csv` | 31 |
 | `birdieapi-pga-2025-players.csv` | 788 |
 | `birdieapi-pga-2025-results.csv` | 5,750 |
 | `birdieapi-pga-2025-tournaments.csv` | 48 |
